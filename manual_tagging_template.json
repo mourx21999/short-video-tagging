@@ -1,0 +1,48 @@
+{
+  "video_metadata": {
+    "filename": "example_video.mp4",
+    "duration_seconds": 45,
+    "resolution": "1280x720",
+    "fps": 30,
+    "description": "Short description of video content"
+  },
+  "manual_tags": {
+    "audio_tags": {
+      "primary_audio_type": "music|speech|environmental|mixed",
+      "music_genre": "rock|pop|classical|jazz|electronic|none",
+      "instruments": ["guitar", "drums", "piano", "vocals"],
+      "audio_mood": "energetic|calm|dramatic|upbeat|melancholic",
+      "speech_present": true,
+      "environmental_sounds": ["birds", "traffic", "water", "crowd"],
+      "audio_quality": "clear|muffled|noisy|distorted"
+    },
+    "visual_tags": {
+      "scene_type": "indoor|outdoor|studio|stage|nature|urban",
+      "primary_subjects": ["person", "animal", "object", "landscape"],
+      "activities": ["dancing", "singing", "walking", "cooking", "sports"],
+      "objects_visible": ["car", "building", "tree", "instrument", "food"],
+      "scene_mood": "bright|dark|colorful|monochrome|dramatic|calm",
+      "camera_movement": "static|panning|zooming|handheld|smooth"
+    },
+    "emotion_tags": {
+      "overall_emotion": "joy|sadness|anger|fear|surprise|disgust|neutral",
+      "emotion_confidence": 0.8,
+      "secondary_emotions": ["excitement", "anticipation"],
+      "emotion_source": "facial_expression|body_language|music|context|speech",
+      "emotional_intensity": "low|medium|high"
+    },
+    "content_tags": {
+      "genre": "music|comedy|drama|educational|sports|news|advertisement",
+      "target_audience": "children|teens|adults|general",
+      "content_type": "professional|user_generated|stock_footage",
+      "themes": ["friendship", "achievement", "nature", "technology"]
+    }
+  },
+  "expected_model_performance": {
+    "audio_difficulty": "easy|medium|hard",
+    "visual_difficulty": "easy|medium|hard", 
+    "emotion_difficulty": "easy|medium|hard",
+    "potential_challenges": ["multiple_speakers", "background_noise", "fast_cuts", "poor_lighting"]
+  },
+  "notes": "Any additional observations or special considerations"
+}

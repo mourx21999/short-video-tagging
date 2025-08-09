@@ -1,0 +1,48 @@
+{
+  "video_metadata": {
+    "filename": "E1_birthday_celebration.mp4",
+    "duration_seconds": 50,
+    "resolution": "1920x1080",
+    "fps": 25,
+    "description": "Birthday celebration with children and adults, singing and laughter"
+  },
+  "manual_tags": {
+    "audio_tags": {
+      "primary_audio_type": "mixed",
+      "music_genre": "none",
+      "instruments": ["vocals"],
+      "audio_mood": "energetic",
+      "speech_present": true,
+      "environmental_sounds": ["laughter", "clapping", "singing"],
+      "audio_quality": "clear"
+    },
+    "visual_tags": {
+      "scene_type": "indoor",
+      "primary_subjects": ["person", "children", "adults"],
+      "activities": ["singing", "clapping", "celebrating"],
+      "objects_visible": ["cake", "candles", "table", "decorations"],
+      "scene_mood": "bright",
+      "camera_movement": "handheld"
+    },
+    "emotion_tags": {
+      "overall_emotion": "joy",
+      "emotion_confidence": 0.95,
+      "secondary_emotions": ["excitement", "surprise", "anticipation"],
+      "emotion_source": "facial_expression",
+      "emotional_intensity": "high"
+    },
+    "content_tags": {
+      "genre": "personal",
+      "target_audience": "general",
+      "content_type": "user_generated",
+      "themes": ["celebration", "family", "milestone"]
+    }
+  },
+  "expected_model_performance": {
+    "audio_difficulty": "medium",
+    "visual_difficulty": "medium",
+    "emotion_difficulty": "easy",
+    "potential_challenges": ["multiple_voices", "overlapping_sounds", "varying_lighting"]
+  },
+  "notes": "Prime example for joy detection - multiple clear emotional cues from faces, voices, and context. Mixed audio adds complexity"
+}

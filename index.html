@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Short Video Tagging</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Short Video Tagging</h1>
+            <p>Tag and organize your short videos efficiently</p>
+        </header>
+
+        <main>
+            <section class="upload-section">
+                <div class="upload-area">
+                    <input type="file" id="videoInput" accept="video/*" multiple>
+                    <label for="videoInput" class="upload-label">
+                        <div class="upload-content">
+                            <span class="upload-icon">📹</span>
+                            <p>Click to upload videos or drag and drop</p>
+                        </div>
+                    </label>
+                </div>
+            </section>
+
+            <section class="video-section">
+                <div class="video-container">
+                    <video id="videoPlayer" controls style="display: none;">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+
+                <div class="tagging-panel">
+                    <h3>Add Tags</h3>
+                    <input type="text" id="tagInput" placeholder="Enter tags separated by commas">
+                    <button id="addTagsBtn">Add Tags</button>
+                    
+                    <div class="tags-display">
+                        <h4>Current Tags:</h4>
+                        <div id="tagsList"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="video-library">
+                <h3>Video Library</h3>
+                <div id="videoGrid" class="video-grid"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

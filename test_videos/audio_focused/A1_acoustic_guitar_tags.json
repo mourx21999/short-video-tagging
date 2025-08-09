@@ -1,0 +1,48 @@
+{
+  "video_metadata": {
+    "filename": "A1_acoustic_guitar_music.mp4",
+    "duration_seconds": 45,
+    "resolution": "1920x1080",
+    "fps": 30,
+    "description": "Close-up acoustic guitar performance with clear fingerpicking"
+  },
+  "manual_tags": {
+    "audio_tags": {
+      "primary_audio_type": "music",
+      "music_genre": "acoustic",
+      "instruments": ["guitar", "acoustic_guitar"],
+      "audio_mood": "calm",
+      "speech_present": false,
+      "environmental_sounds": [],
+      "audio_quality": "clear"
+    },
+    "visual_tags": {
+      "scene_type": "indoor",
+      "primary_subjects": ["person", "instrument"],
+      "activities": ["playing_guitar", "musical_performance"],
+      "objects_visible": ["guitar", "hands", "strings"],
+      "scene_mood": "calm",
+      "camera_movement": "static"
+    },
+    "emotion_tags": {
+      "overall_emotion": "neutral",
+      "emotion_confidence": 0.7,
+      "secondary_emotions": ["peaceful", "focused"],
+      "emotion_source": "music",
+      "emotional_intensity": "low"
+    },
+    "content_tags": {
+      "genre": "music",
+      "target_audience": "general",
+      "content_type": "professional",
+      "themes": ["music", "skill", "artistry"]
+    }
+  },
+  "expected_model_performance": {
+    "audio_difficulty": "easy",
+    "visual_difficulty": "easy",
+    "emotion_difficulty": "medium",
+    "potential_challenges": ["subtle_emotions", "minimal_visual_action"]
+  },
+  "notes": "Ideal test case for clean audio classification - single instrument, clear recording quality, minimal background noise"
+}

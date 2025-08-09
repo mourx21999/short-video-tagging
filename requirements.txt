@@ -1,0 +1,13 @@
+torch>=2.0.0
+transformers>=4.30.0
+datasets
+pillow
+numpy
+pandas
+psutil
+librosa
+soundfile
+opencv-python
+accelerate
+sentencepiece
+protobuf

@@ -1,0 +1,32 @@
+# Core ML and HuggingFace dependencies
+torch>=2.0.0
+transformers>=4.30.0
+accelerate>=0.20.0
+huggingface_hub>=0.17.0
+
+# Audio processing
+librosa>=0.10.0
+soundfile>=0.12.0
+
+# Image processing  
+Pillow>=9.0.0
+opencv-python>=4.8.0
+
+# Utilities
+numpy>=1.21.0
+pandas>=1.5.0
+tqdm>=4.65.0
+
+# System monitoring
+psutil>=5.9.0
+
+# Optional: GPU acceleration
+# torch-audio  # Uncomment if using PyTorch audio features
+
+# Optional: ONNX runtime for faster inference  
+# onnxruntime-gpu>=1.15.0  # For GPU
+# onnxruntime>=1.15.0      # For CPU only
+
+# Development and testing
+pytest>=7.0.0
+jupyter>=1.0.0

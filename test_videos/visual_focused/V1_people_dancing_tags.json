@@ -1,0 +1,48 @@
+{
+  "video_metadata": {
+    "filename": "V1_people_dancing.mp4",
+    "duration_seconds": 60,
+    "resolution": "1280x720",
+    "fps": 30,
+    "description": "Group of people dancing in an outdoor setting with upbeat music"
+  },
+  "manual_tags": {
+    "audio_tags": {
+      "primary_audio_type": "music",
+      "music_genre": "pop",
+      "instruments": ["synthesizer", "drums", "bass"],
+      "audio_mood": "energetic",
+      "speech_present": false,
+      "environmental_sounds": ["outdoor_ambience"],
+      "audio_quality": "clear"
+    },
+    "visual_tags": {
+      "scene_type": "outdoor",
+      "primary_subjects": ["person", "multiple_people"],
+      "activities": ["dancing", "group_activity", "movement"],
+      "objects_visible": ["people", "clothing", "ground", "trees"],
+      "scene_mood": "bright",
+      "camera_movement": "smooth"
+    },
+    "emotion_tags": {
+      "overall_emotion": "joy",
+      "emotion_confidence": 0.9,
+      "secondary_emotions": ["excitement", "energy"],
+      "emotion_source": "body_language",
+      "emotional_intensity": "high"
+    },
+    "content_tags": {
+      "genre": "music",
+      "target_audience": "general",
+      "content_type": "user_generated",
+      "themes": ["friendship", "celebration", "movement"]
+    }
+  },
+  "expected_model_performance": {
+    "audio_difficulty": "easy",
+    "visual_difficulty": "medium",
+    "emotion_difficulty": "easy",
+    "potential_challenges": ["multiple_subjects", "motion_blur", "outdoor_lighting"]
+  },
+  "notes": "Excellent for testing human activity recognition and positive emotion detection. Multiple people provide complexity for visual analysis"
+}
